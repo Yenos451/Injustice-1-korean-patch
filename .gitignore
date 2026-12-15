@@ -1,0 +1,34 @@
+# ==============================================================================
+# Copyrighted original game files & legacy patch files (NEVER commit to Git!)
+# ==============================================================================
+Vanilla_Files/
+Original_Files/
+
+# ==============================================================================
+# Unpacked / derived game configs, English source texts, and 2014 v0 snapshots
+# ==============================================================================
+Workspace/Config/
+Workspace/Localization/
+Workspace/Translation/*.tsv
+Workspace/Font/ui_c_inGameFonts_kor.gfx
+
+# ==============================================================================
+# Build outputs & temporary build folders (distribute EXEs via GitHub Releases)
+# ==============================================================================
+Build/Modernized_Patch/
+Build/_patcher_tmp/
+Build/_editor_tmp/
+Build/*.exe
+
+# ==============================================================================
+# OS / IDE / Editor temporary files
+# ==============================================================================
+*.bak
+*.vanilla_bak
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+.vs/
+bin/
+obj/

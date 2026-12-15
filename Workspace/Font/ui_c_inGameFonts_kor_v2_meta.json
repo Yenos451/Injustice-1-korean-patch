@@ -1,0 +1,15 @@
+{
+    "Version":  2,
+    "FontFamily":  "Noto Sans KR",
+    "FontWeight":  "SemiBold",
+    "SwfFontName":  "Injustice",
+    "TexFileName":  "ui_c_inGameFonts_kor_F0.tga",
+    "TexWidth":  4096,
+    "TexHeight":  2048,
+    "NominalSize":  75,
+    "PadPixels":  3,
+    "GlyphCount":  2549,
+    "UsedHeight":  1776,
+    "GfxBytes":  86860,
+    "Dxt5Bytes":  8388608
+}
