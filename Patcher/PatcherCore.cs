@@ -35,7 +35,7 @@ namespace InjusticeKorPatcher
 
     public class PayloadMeta
     {
-        public string Version = "2.0";
+        public string Version = "1.0.0";
         public string BuildDate = "";
         public string FontSummary = "Noto Sans KR SemiBold (4096x2048 GPU 아틀라스, 2,549자)";
         public string TranslationSummary = "본편 + DLC 12종 100% 전면 재번역 (10,188건)";

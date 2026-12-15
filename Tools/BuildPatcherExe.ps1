@@ -3,7 +3,7 @@
 # file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
 param(
-    [string]$Version = "2.0",
+    [string]$Version = "1.0.0",
     [switch]$SkipSelfTest
 )
 
