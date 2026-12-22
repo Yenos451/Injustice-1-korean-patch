@@ -1,6 +1,9 @@
-# Injustice: Gods Among Us Ultimate Edition — 현대화 한글 패치 (PC / Steam)
+# 인저스티스 1 한글패치 — Injustice: Gods Among Us Ultimate Edition (PC / Steam)
 
-*Injustice: Gods Among Us Ultimate Edition* (PC / Steam)을 위한 **동적(Zero-Original-Bytes) 현대화 한글 패치**, **단독 실행 GUI 패처**, **번역 비교·수정 에디터**, 그리고 **Font v2 GPU 텍스처 아틀라스 빌드 도구** 프로젝트입니다.
+**인저스티스: 갓즈 어몽 어스 얼티밋 에디션** (*Injustice: Gods Among Us Ultimate Edition*, PC / 스팀)을 위한 **현대화 한글패치(동적 패치 엔진)**, **단독 실행 GUI 패처**, **번역 비교·수정 에디터**, 그리고 **Font v2 GPU 텍스처 아틀라스 빌드 도구** 프로젝트입니다.
+
+> **👉 [최신 버전 한글패치 다운로드 (GitHub Releases)](https://github.com/Yenos451/Injustice-1-korean-patch/releases/latest)**  
+> 일반 사용자분들은 위 링크에서 **`InjusticeKorPatcher.exe`**(약 0.91 MB) 하나만 받아 실행하시면 됩니다.
 
 ---
 
@@ -27,7 +30,7 @@
 
 ## 설치 및 사용 방법 (일반 사용자)
 
-1. GitHub Releases에서 **`InjusticeKorPatcher.exe`**를 내려받아 실행합니다. *(Windows 기본 `.NET Framework 4.x` 사용, 별도 런타임 불필요)*
+1. [GitHub Releases 페이지](https://github.com/Yenos451/Injustice-1-korean-patch/releases/latest)에서 **`InjusticeKorPatcher.exe`**를 내려받아 실행합니다. *(Windows 기본 `.NET Framework 4.x` 사용, 별도 런타임 불필요)*
 2. Steam 게임 폴더가 자동 감지되면 **`한글 패치 설치 / 업데이트`** 버튼을 클릭합니다.
 3. Steam 라이브러리 → *Injustice: Gods Among Us Ultimate Edition* 우클릭 → **속성** → **일반** → **시작 옵션**에 아래 문구를 입력합니다.
    ```text

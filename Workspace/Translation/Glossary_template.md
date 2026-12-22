@@ -43,7 +43,7 @@
 | 영문 원문 | 권장 한글 표기 | 비고 |
 | :--- | :--- | :--- |
 | Justice League | 저스티스 리그 | |
-| Regime | 레짐 (또는 독재 정권) | 원작 톤에 맞춰 선택 필요 |
+| Regime | 정권 | 단일 지구 정권(One-Earth Regime) · 코스튬명 통일 |
 | Insurgency | 반군 (또는 인서전시) | |
 | Metropolis | 메트로폴리스 | |
 | Gotham City | 고담 시티 / 고담 | |
