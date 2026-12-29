@@ -1,5 +1,10 @@
 # 인저스티스 1 한글패치 — Injustice: Gods Among Us Ultimate Edition (PC / Steam)
 
+[![Latest Release](https://img.shields.io/github/v/release/Yenos451/Injustice-1-korean-patch?label=Release&color=e8b94e&style=flat-square)](https://github.com/Yenos451/Injustice-1-korean-patch/releases/latest)
+[![Code License: MPL-2.0](https://img.shields.io/badge/Code_License-MPL_2.0-brightgreen?style=flat-square)](https://github.com/Yenos451/Injustice-1-korean-patch/blob/main/LICENSE)
+[![Translation License: CC BY-NC-SA 4.0](https://img.shields.io/badge/Translation-CC_BY--NC--SA_4.0-blue?style=flat-square)](https://github.com/Yenos451/Injustice-1-korean-patch/blob/main/Workspace/Translation/LICENSE-TRANSLATION.md)
+[![Font License: SIL OFL 1.1](https://img.shields.io/badge/Font_License-SIL_OFL_1.1-lightgrey?style=flat-square)](https://github.com/Yenos451/Injustice-1-korean-patch/blob/main/THIRD_PARTY_LICENSES.md)
+
 **인저스티스: 갓즈 어몽 어스 얼티밋 에디션** (*Injustice: Gods Among Us Ultimate Edition*, PC / 스팀)을 위한 **현대화 한글패치(동적 패치 엔진)**, **단독 실행 GUI 패처**, **번역 비교·수정 에디터**, 그리고 **Font v2 GPU 텍스처 아틀라스 빌드 도구** 프로젝트입니다.
 
 > **👉 [최신 버전 한글패치 다운로드 (GitHub Releases)](https://github.com/Yenos451/Injustice-1-korean-patch/releases/latest)**  
