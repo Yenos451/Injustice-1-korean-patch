@@ -19,6 +19,7 @@ Build/Modernized_Patch/
 Build/_patcher_tmp/
 Build/_editor_tmp/
 Build/*.exe
+Build/*.png
 
 # ==============================================================================
 # OS / IDE / Editor temporary files
